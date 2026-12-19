@@ -1,0 +1,11 @@
+# Gooodies 跨區順暢看｜OpenBox / Mihomo 央视直连规则集
+# behavior: classical
+# format: text
+# 在 OpenBox 规则集关联时，策略选择 DIRECT
+
+DOMAIN-SUFFIX,cctv.cn
+DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cntv.cn
+DOMAIN-SUFFIX,cntv.com
+DOMAIN-SUFFIX,citvc.com
+DOMAIN-SUFFIX,yangshipin.cn
